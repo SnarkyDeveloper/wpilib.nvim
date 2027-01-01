@@ -1,4 +1,5 @@
 return {
+  { tag = '2027.1-1.0-beta', stable = false },
   { tag = '2027.0.0-alpha-8', stable = false },
   { tag = '2027.0.0-alpha-7', stable = false },
   { tag = '2027.0.0-alpha-6', stable = false },
