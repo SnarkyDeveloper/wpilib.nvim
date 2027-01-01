@@ -15,7 +15,7 @@ An **UNOFFICIAL** Neovim plugin for FRC
 
 ## TODO
 * [-] Add github workflow to update the versions every month
-* [-] Initalize .wpilib/wpilib-preferences 
+* [-] Initialize .wpilib/wpilib-preferences 
 
 ## Installation
 
